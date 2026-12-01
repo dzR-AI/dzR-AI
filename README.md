@@ -1,16 +1,17 @@
-## Hi there 👋
+# Hi, I'm dzR 👋
 
-<!--
-**dzR-AI/dzR-AI** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### 🤖 AI Engineer | Builder | Automation Enthusiast
 
-Here are some ideas to get you started:
+- 🧠 Working with LLMs, AI agents & machine learning
+- ⚙️ Building tools that automate the boring stuff
+- 🌱 Currently learning: *vul in*
+- 📫 Reach me: *vul in*
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🛠️ Tech Stack
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
+![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat&logo=pytorch&logoColor=white)
+![OpenAI](https://img.shields.io/badge/LLMs-412991?style=flat&logo=openai&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
+
+> "Code. Train. Deploy. Repeat."
