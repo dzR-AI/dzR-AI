@@ -4,8 +4,7 @@
 
 - 🧠 Working with LLMs, AI agents & machine learning
 - ⚙️ Building tools that automate the boring stuff
-- 🌱 Currently learning: *vul in*
-- 📫 Reach me: *vul in*
+- 📫 Reach me: open an issue on any of my repos or check out [dzR IT](https://github.com/dzR-AI)
 
 ### 🛠️ Tech Stack
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
